@@ -139,6 +139,7 @@ Grädde Visp-, original/laktosfri
 Grädde/Vaniljvisp, original/laktosfri
 Grönsaker
 Grötbar
+Guldsparid, färsk
 Gårdsgris, kokt, griljerad, eko
 Halloumiost, original
 Hamburgare av nöt/högrev
@@ -240,7 +241,9 @@ Lantbröd Grekiskt-
 Lasagne Karins Familje-/Lyx-
 Lasagneplattor, eko
 Lax, kallrökt, skivad
-Lax, ojämna bitar
+Lax, ojämna bitar, fryst
+Laxbakelse/Räkbakelse
+Laxburgare m. fetaost, förstekt
 Laxburgare, 2-p
 Levain/Råglevain, surdeg, skivat
 Levainbröd, butiksbakat
@@ -351,9 +354,8 @@ Risgröt, rullpack
 Roquefort, blåmögelost
 Rostasfilé av nöt
 Rostbiff av nöt, grillad
-Räkor m. skal 100/140
 Räkor m. skal 100/140, frysta
-Räkor, skalade
+Räkor, skalade, frysta
 Rödbeta
 Rödbeta, skivad, inlagd
 Rödkål/Vitkål
@@ -372,6 +374,7 @@ Servetter
 Shortribs av fläskkött
 Sill i glas
 Sirap
+Skagenröra
 Skedvåg, digital
 Skinka Fiocchetto, skivad
 Skinka Jamon Serrano, skivad

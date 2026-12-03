@@ -1,3 +1,4 @@
+Amaryllis Jumbo- i kruka
 Amaryllis, 2-stänglad i kruka
 Amaryllis, 2-stänglad, i kruka
 Amaryllis/Julglöd m. glitter
@@ -75,6 +76,7 @@ Chokladpåse Daim
 Chokladpåse Kexchoklad, 8-p
 Chokladpåse Twist
 Clementin
+Cognacsost/Romost/Whiskeyost
 Creme Brûlée, 2-p
 Crispy Fish
 Crème Fraiche, naturell
@@ -94,6 +96,7 @@ Digestivekex, original/fullkorn
 Dip Cheddar-
 Edamer/Gouda/Gräddis/Port Salut Familjefavoriter, skivad
 Elvisp
+Energidryck Juledition
 Entrecôte av nöt
 Entrecôte/Ryggbiff av nöt
 Farinsocker, brunt
@@ -155,6 +158,7 @@ Hundsnacks
 Hushållsost från Götene
 Hyacint
 Hyacint i kruka
+Hyacint, 3-p
 Höna
 Hönökaka/Lantbröd Grekiskt
 Jarlsbergost
@@ -171,6 +175,7 @@ Julgräddost
 Julkaktus Quattrolore i kruka
 Julkalkon, skivad
 Julkyckling
+Julmust
 Julmust, 12-p
 Julrevbensspjäll av fläskkött
 Julrevbensspjäll av fläskkött, tunna
@@ -187,6 +192,7 @@ Julskinka, rimmad
 Julskinka, skivad
 Julstjärna Alaska, grenad
 Julstjärna Jester
+Julstjärna XL
 Julstjärna, grenad
 Julstubbe
 Jultomte m. godis
@@ -212,6 +218,7 @@ Kiwi, grön i ask
 Knut Kanel-/Kardemumma-
 Knäckebröd Sandwich, 2-p
 Knäckebröd Trekant
+Kokkorv m. skinn, 6-p, konserv
 Kokosmjölk, konserv, eko
 Kronljus
 Kronljus LED
@@ -245,6 +252,7 @@ Lax, ojämna bitar, fryst
 Laxbakelse/Räkbakelse
 Laxburgare m. fetaost, förstekt
 Laxburgare, 2-p
+Laxfilé, 4-p, fryst
 Levain/Råglevain, surdeg, skivat
 Levainbröd, butiksbakat
 Leverpastej, skivbar
@@ -257,9 +265,11 @@ Läsk, glasflaska, 24-p
 Läsk/Mixers
 Lök, gul i påse, eko
 Lök, röd i nät
+Lösviktsgodis
 Lövbiff av nöt, skivad
 Majonnäs
 Majonnäs i glas
+Majonnäs i tub
 Majskyckling, hel
 Majspuffar
 Makaroner Fullkorns-
@@ -307,29 +317,35 @@ Ost m. calvados
 Ostbricka
 Pajdeg/Smördeg
 Palsternacka
+Pan Pizza, ost & skinka, 9-p
 Pan Pizza/Pirog
 Papper Hushålls-
 Papper Hushålls-/Papper Toa- Classic
 Papper Toalett-
 Papper Toalett- Classic
 Papper Tork-
+Paprika Spets-, röd i påse
 Paprikamix i påse, 2-p
 Pasta
+Pasta Blå Boxen
 Pasta Form-
 Pasta Fusilli/Penne Rigate
 Pasta Snabb-
 Pastéis de Nata, 4-p
 Pepparbiff av rostbiff
+Pepparkaka Favoritmix
 Pepparkaka Lebkuchen, aprikosfylld
 Pepparkaka, mjuk
 Pepparkakor
 Pepparkakor, original/favoritmix
 Pepparkaksdeg
 Persimon
+Pinsa
 Pinsa XL, surdeg
 Pizza, buffelmozzarella/skinka
 Plastfolie
 Plastfolie/Ugns- & Grillfolie
+Plommon
 Plättpanna, non-stick
 Pomelo Honungs-
 Pommes
@@ -367,6 +383,7 @@ Salami, lufttorkad, 3-p
 Salamisticks
 Sallad Krisp- i kruka, eko
 Salladsost
+Semla Saffrans-, 2-p
 Senap Dijon-
 Senap Jul-/Skånsk-, glasburk
 Senap i tub
@@ -390,7 +407,9 @@ Smörgåsgurka, skivad, inlagd
 Snabbkaffe Original, softpack
 Snabbkaffe, original
 Snacks
+Sockertoppsgran i jutesäck
 Spareribs av fläskkött
+Spetskål
 Sprayflaska
 Springform
 Stavmixerset
@@ -432,6 +451,7 @@ Våffelmix
 Våtservetter
 Vörtbröd, skivat
 Wokgrönsaker/Ärter i påse
+Yoghurt Grekisk-
 Yoghurt Mild-, naturell, eko
 Yoghurt YO-, frukt
 Ädelost

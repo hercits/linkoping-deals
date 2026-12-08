@@ -44,6 +44,7 @@ Buljongtärning
 Bulle Kanel-/Vanilj-/Lussekatt
 Bulle Saffran-
 Bär, frysta
+Böckling, rökt
 Caviar Tång
 Caviar Tång-, röd/svart
 Champinjoner Skogs- i ask
@@ -90,6 +91,7 @@ Fish & Crisp/Nuggets
 Flergångsglas, plast
 Fläskkarré, benfri
 Fläskkarré/-kotlett, benfri, skivad, 2-p
+Fläskytterfilé Original/Chimichurri/Pepperjack
 Fläskytterfilé av benfri kotlett, mörmarinerad
 Fläskytterfilé, mörmarinerad
 Fralla/Tekaka
@@ -209,6 +211,7 @@ Knäckebröd Din Harmoni/Din Stund
 Knäckebröd Fäbod-, frön & havssalt
 Kokos, riven, original/eko
 Kolaklipp/Lussekatt/Saffransklipp
+Koljafilé, färsk
 Koljaryggfilé
 Kolsyremaskin Gigapack
 Koriander/Mynta i påse
@@ -306,6 +309,7 @@ Pasta
 Pasta Snabb-
 Pasta, korta former, eko
 Pastasås, eko
+Pecorino Romano
 Pepparbiff/Vitlöksbiff av nötinnanlår
 Pepparkaka, mjuk
 Pepparkakor
@@ -329,6 +333,7 @@ Prästost, lagrad
 Pulled Meat, förkokt
 Pyttipanna Ox-
 Päron Migo, 6-p
+Pågenlimpan, skivad
 Renskav
 Revbensspjäll av fläskkött, knäckta
 Revbensspjäll av fläskkött, knäckta, tjocka

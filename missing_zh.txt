@@ -1,9 +1,11 @@
 A-Fil/Filmjölk, eko
 Airfryer
 Allrengöring
+Amaryllis Jumbo- i kruka
 Amaryllis, snittblomma
 Ananas
 Ananas, extra söt
+Ansjovisfilé, konserv
 Antikljus/Kronljus
 Apelsin
 Apelsin i nät
@@ -25,6 +27,7 @@ Bakpulver, original/eko
 Balsam/Schampo
 Bar Nötkrokant-
 Barnmat Min frukt, klämpåse
+Barrväxt i kruka
 Bimi i påse
 Binda/Intimtvätt/Trosskydd
 Blandfärs 50/50
@@ -57,6 +60,7 @@ Chili, inlagd/Pesto
 Chips Västkust-
 Chokladask
 Chokladask Aladdin/Paradis
+Chokladask Grand
 Chokladask Guld
 Chokladask Guldhjärta
 Chokladask Klassiker Deluxe
@@ -77,6 +81,7 @@ Clementin i nät
 Clementin i nät, eko
 Croissant, butiksbakad
 Crème Fraiche, lätt, smaksatt
+Dadlar Mazafati, eko
 Dentastix
 Deo Roll-on
 Deo Roll-on/Duschcreme/Tvål Pump-
@@ -84,6 +89,7 @@ Digestivekex
 Dip Cheddar-
 Doftljus
 Eltandborste iO2 + 4 tandborsthuvud
+Energidryck, lussekatt
 Entrecôte av nöt
 Fiberrost/Originalrost, skivad
 Firre, sprödbakad
@@ -129,9 +135,11 @@ Grädde Visp-
 Grädde, lång hållbarhet
 Grötbar
 Grötbröd, skivat
+Hallon i ask
 Halstablett, påse
 Hamburgare Angus/Smash-, 2-4-p
 Hamburgare av fläsk
+Hamburgare, 4-p
 Hamburgare, eko
 Handdiskmedel Max Power
 Havredryck Barista, mjölkfri, eko
@@ -162,6 +170,7 @@ Julmust, original/light, 12-p
 Julmust, original/sockerfri, 12-p
 Julmust/Läsk
 Julrevbensspjäll av fläskkött
+Julros i kruka
 Julservetter
 Julskinka
 Julskinka Mor Matildas-, senapsgriljerad, skivad
@@ -173,11 +182,13 @@ Julskinka, kokt, griljerad, skivad
 Julskinka, kokt, m. svål
 Julskinka, original/eko
 Julskinka/Julskinka av kyckling, griljerad, skivad
+Julstjärna Alaska, grenad
 Julstjärna Jester
 Julstjärna Jester, i kruka
 Julstjärna Midi
 Julstjärna XL
 Julstrumpa m. godis
+Julöl, alkoholfri, flaska
 Jättefranska/Rasker, skivad
 Kaffe Brygg-
 Kaffebryggare
@@ -233,6 +244,7 @@ Kycklingfilé, naturell/marinerad, strimlad
 Kycklingfilé/Kycklingvingar
 Kycklinghjärta/-lever/-mage
 Kycklingköttbullar
+Kycklinglårfilé XXL
 Köksassistent
 Köksvåg, digital
 Köttbullar
@@ -241,6 +253,7 @@ Köttbullar, eko
 Lammkorv Provencal/Salsicciafärs
 Lammstek m. ben
 Lampa LED
+Lax, hel sida, kallrökt/varmrökt
 Laxburgare/Västkustburgare
 Laxfilé, 4-p, fryst
 Laxfilé, fryst
@@ -275,8 +288,10 @@ Marshmallows, mini
 Marsipanbröd
 Matkex
 Matkex, smaksatta
+Mazarin Saffran-/Muffins Saffran-
 Melon Honungs-
 Micellärvatten
+Miniros m. glitter
 Mjölk, eko
 Mjölk, rosa
 Mjölkdryck, laktosfri
@@ -295,6 +310,7 @@ Olivolja Extra Virgin, eko
 Onsalakorv
 Ost Familjefavoriter
 Ost, lagrad
+Ostbricka Festive Selection
 Oxbringa av nöt
 Palsternacka
 Pan Pizza, 9-p
@@ -323,6 +339,8 @@ Pizzabotten
 Pizzadeg/Pizzakit
 Pizzamjöl/Vetemjöl
 Plastfolie/Ugns- & Grillfolie
+Plommon
+Polkagriskäppar
 Potatis i påse, eko
 Potatis, fast sort i påse
 Pralin Mjölkchoklad-, bollar
@@ -340,6 +358,7 @@ Revbensspjäll av fläskkött, knäckta, tjocka
 Revbensspjäll av fläskkött, tjocka, knäckta
 Ris, eko
 Rostbiff av nöt
+Russin
 Räkor Ishavs- 150/250, skalade, stora, frysta
 Räkor Vannamei- färska
 Räkor i lake
@@ -355,6 +374,7 @@ Rödkål
 Saffran
 Salami
 Salami i kupa, skivad
+Salami Ädel-
 Sallad Gentile-
 Sallad i påse, eko
 Salladsmix i påse
@@ -399,9 +419,12 @@ Tandborsthuvud iO, refill
 Tepåse
 Tepåse, eko
 Toalettrengöring Fresh Disc
+Tomat Cocktail- på kvist i ask
 Tomat, krossad, smaksatt, tetrapack
+Tomatmix
 Tomatmix i ask
 Tonfisk, konserv
+Torsk, tempurainbakad
 Torskryggfilé
 Torskryggfilé, 3-p
 Tortilla Majs-
@@ -423,6 +446,7 @@ Vindruvor Autumn Crisp, gröna, kärnfria
 Vindruvor, gröna
 Vörtbröd
 Vörtbröd, skivat
+Yoghurt Grekisk-, naturell
 Yoghurt Lätt-, vanilj
 Yoghurt Mild-, naturell
 Yoghurt Protein-

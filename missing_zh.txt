@@ -177,6 +177,7 @@ Jordnötssmör, eko
 Juice Citron-/Lime-, flaska, eko
 Juice/Lemonad
 Juice/Lemonad/Nektar
+Julbukett
 Julebrunost
 Juledamerost
 Julefröjd m. russin, skivat
@@ -199,6 +200,7 @@ Julprinskorv
 Julprinskorv, skinnfri, laktosfri
 Julrevbensspjäll av fläskkött, förkokta
 Julrevbensspjäll av fläskkött, honungsmarinerad
+Julrevbensspjäll av fläskkött, mörmarinerade
 Julrevbensspjäll av fläskkött, tunna
 Julservetter
 Julskinka av rapsgris, kokt/rimmad
@@ -288,6 +290,7 @@ Lök Röd-, picklad
 Lök, gul/Morot/Palsternacka
 Lök, gul/röd i nät
 Lök, röd i nät
+Lösviktsgodis
 Majonnäs
 Majonnäs Citron-/Lätt-/Äkta- i tub
 Majonnäs i glas

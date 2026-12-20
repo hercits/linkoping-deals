@@ -811,10 +811,20 @@ button { cursor: pointer; }
 .day { border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 6px 2px 5px; display: grid; gap: 0; justify-items: center; min-width: 0; }
 .day b { font-size: 13.5px; }
 .day span { font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.day i { font-style: normal; font-size: 11px; color: var(--muted); }
+.day i { font-style: normal; font-size: 11px; color: var(--muted); white-space: nowrap; max-width: 100%; overflow: hidden; }
 .day.today span { color: var(--accent); font-weight: 600; }
 .day[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .day[aria-pressed="true"] span, .day[aria-pressed="true"] i { color: var(--accent-ink); }
+.meals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 10px; }
+.mealbtn { border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 8px 9px 7px; display: grid; gap: 2px; align-content: start; text-align: left; min-width: 0; color: var(--ink); }
+.mealbtn .ml { font-size: 12px; color: var(--muted); font-weight: 600; }
+.mealbtn b { font-size: 13.5px; font-weight: 600; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.mealbtn .mk { font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.mealbtn[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.mealbtn[aria-pressed="true"] .ml { color: var(--accent); }
+.daysum { margin: 8px 2px 0; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.daysum b { color: var(--ink); font-weight: 600; }
+.daysum span { white-space: nowrap; }
 .recipe { margin-top: 12px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .rhead { padding: 14px 14px 12px; display: grid; gap: 4px; }
 .kicker { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -868,6 +878,7 @@ footer a { color: inherit; }
   .fact { padding: 9px 10px; }
   .fact b { font-size: 19px; }
   .day b { font-size: 12.5px; }
+  .day i { font-size: 10.5px; letter-spacing: -0.03em; }
   .row { grid-template-columns: 48px minmax(0, 1fr) auto; gap: 10px; padding: 9px 10px; }
   .thumb { width: 48px; height: 48px; }
   .tag { min-width: 72px; }
@@ -919,14 +930,16 @@ footer a { color: inherit; }
   <div id="menuView" hidden>
     <div class="days" id="days" role="group" aria-label="选择哪一天"></div>
     <div id="menuBody">
+      <div class="meals" id="meals" role="group" aria-label="选择哪一顿"></div>
+      <p class="daysum" id="daysum"></p>
       <article class="recipe" id="recipe"><p class="empty">正在读取本周菜单…</p></article>
       <section class="shop" id="shop"></section>
     </div>
   </div>
 
   <footer>
-    <p class="fmenu" hidden>每周一早上生成新一周的晚餐：七天不重样，也尽量不和上周重复。搭配参考瑞典食品局（Livsmedelsverket）的建议：每周两次鱼、两次素食、两次鸡肉，红肉只安排一次，主食用糙米、全麦意面、藜麦或土豆，每顿蔬菜占一半左右。会优先选主要食材这周在打折的菜。</p>
-    <p class="fmenu" hidden>热量和蛋白质按常见营养成分（生重）估算。大份和小份按两个人每天大约 2800 和 1800 kcal 的需要、晚餐占三分之一来分。价格：打折的食材按超市本周特价，其他按 Willys 官网当前的常规价（取不到时用估算价），按实际用量折算，整包买会有剩。最终以店里价签为准。</p>
+    <p class="fmenu" hidden>每周一早上生成新一周的早餐、午餐和晚餐：21 顿不重样，也尽量不和上周重复，选菜不看哪样在打折。午餐和晚餐每周安排三次鱼虾、四次鸡肉、五次猪牛羊、两次蛋或豆类，同一种主料一周里尽量只出现一次。工作日早餐 15 分钟以内，午餐 30 分钟以内（也可以前一晚做好带饭），晚餐 1 小时以内；包饺子、炖牛肉这类费时的放在周末。所有菜都不放奶酪。</p>
+    <p class="fmenu" hidden>热量和蛋白质按常见营养成分（生重）估算。大份和小份按两个人每天大约 2800 和 1800 kcal 来分：早餐约占四分之一，午餐和晚餐各约三分之一，剩下一成左右留给水果、零食和咖啡。价格：这周正好在打折的食材按超市特价算，其他按 Willys 官网当前的常规价（取不到时用估算价），按实际用量折算，整包买会有剩。最终以店里价签为准。</p>
     <p class="fdeals">每条优惠第一行是品牌加中文名，第二行是和店里价签一致的瑞典语原名，第三行是品牌和规格。点开可以看大图和限购、有效期等信息。</p>
     <p class="fdeals">优惠和商品图片来自 <a href="https://matpriskollen.se" target="_blank" rel="noopener">Matpriskollen</a>，每天早上自动更新。地图 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors。距离是到 Vallastaden 的直线距离。</p>
     <p class="fdeals">Willys 和 Hemköp 的优惠会对照超市官网核实：标“✓ 真降价”表示特价低于这家店近 30 天的最低价（瑞典法律要求商家公布这个价格）；其他超市官网不提供原价，暂时无法核实。“比价”是 Matpriskollen 给出的每公斤、每升或每件价格，方便不同包装之间比较。标了“会员”的需要会员卡，限购和有效期点开就能看到，最终以店内价签为准。中文名是翻译的，新上架的商品可能暂时只有瑞典语。</p>
@@ -1279,29 +1292,47 @@ footer a { color: inherit; }
   });
 
   // ---------------------------------------------------------------- weekly menu
-  let MENU = null, dayIdx = 0;
+  let MENU = null, dayIdx = 0, mealIdx = 0;
   const TODAY = (() => { try { return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Stockholm" }).format(new Date()); } catch (e) { return new Date().toISOString().slice(0, 10); } })();
+  const HOUR = (() => { try { return Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Stockholm", hour: "numeric", hourCycle: "h23" }).format(new Date())); } catch (e) { return new Date().getHours(); } })();
   const md = (iso) => { const [, m, d] = iso.split("-").map(Number); return `${m}月${d}日`; };
   const shortDate = (iso) => { const [, m, d] = iso.split("-").map(Number); return `${m}/${d}`; };
   const storeKm = (sid, k) => (BYID[sid] && BYID[sid].km != null ? BYID[sid].km : k);
   const endDate = (ts) => { if (!ts) return ""; const d = new Date(ts * 1000); return `${d.getMonth() + 1}月${d.getDate()}日`; };
   const krs = (v) => kr(v, v < 20 ? 2 : 0);
+  const mins = (t) => (t >= 60 ? `${+(t / 60).toFixed(1)} 小时` : `${t} 分钟`);
 
   function initMenu(menu) {
-    MENU = menu && Array.isArray(menu.days) && menu.days.length === 7 ? menu : null;
+    const ok = menu && Array.isArray(menu.days) && menu.days.length === 7 && menu.days.every((d) => Array.isArray(d.meals) && d.meals.length === 3);
+    MENU = ok ? menu : null;
     if (!MENU) {
       $("menuBody").innerHTML = `<p class="empty">本周菜单还没生成，明天早上自动更新后就会出现。</p>`;
       return;
     }
     const i = MENU.days.findIndex((d) => d.date === TODAY);
     dayIdx = i >= 0 ? i : (new Date().getDay() + 6) % 7;
-    renderDays(); renderRecipe(); renderShop(TODAY > MENU.days[6].date);
-    const t = MENU.days[dayIdx];
-    $("meta").insertAdjacentHTML("beforeend", `<button type="button" class="tonight" data-tab="menu">${i >= 0 ? "今晚吃" : t.wd}：${esc(t.zh)} →</button>`);
+    mealIdx = i >= 0 ? (HOUR < 10 ? 0 : HOUR < 14 ? 1 : 2) : 0;
+    renderDays(); renderMeals(); renderRecipe(); renderShop(TODAY > MENU.days[6].date);
+    const m = MENU.days[dayIdx].meals[mealIdx];
+    const lead = i >= 0 ? ["早餐吃", "午饭吃", "今晚吃"][mealIdx] : `${MENU.days[dayIdx].wd}${m.meal_zh}`;
+    $("meta").insertAdjacentHTML("beforeend", `<button type="button" class="tonight" data-tab="menu">${lead}：${esc(m.zh)} →</button>`);
   }
 
   function renderDays() {
-    $("days").innerHTML = MENU.days.map((d, i) => `<button type="button" class="day${d.date === TODAY ? " today" : ""}" data-day="${i}" aria-pressed="${i === dayIdx}" title="${esc(d.zh)}"><b>${d.wd}</b><span>${d.date === TODAY ? "今天" : shortDate(d.date)}</span><i>${esc(d.type_zh)}</i></button>`).join("");
+    $("days").innerHTML = MENU.days.map((d, i) => {
+      const [, l, n] = d.meals;
+      return `<button type="button" class="day${d.date === TODAY ? " today" : ""}" data-day="${i}" aria-pressed="${i === dayIdx}" title="${esc(d.meals.map((m) => `${m.meal_zh}：${m.zh}`).join("\n"))}"><b>${d.wd}</b><span>${d.date === TODAY ? "今天" : shortDate(d.date)}</span><i>${esc(l.tag)}/${esc(n.tag)}</i></button>`;
+    }).join("");
+  }
+
+  function renderMeals() {
+    const d = MENU.days[dayIdx];
+    $("meals").innerHTML = d.meals.map((m, i) => {
+      const [big, small] = m.portions;
+      return `<button type="button" class="mealbtn" data-meal="${i}" aria-pressed="${i === mealIdx}"><span class="ml">${esc(m.meal_zh)} · ${mins(m.time)}</span><b>${esc(m.zh)}</b><span class="mk">${big.kcal} / ${small.kcal} kcal</span></button>`;
+    }).join("");
+    const [big, small] = d.portions;
+    $("daysum").innerHTML = `<span>全天三餐：${esc(big.label)} <b>${big.kcal}</b> kcal</span> · <span>${esc(small.label)} <b>${small.kcal}</b> kcal</span> · <span>两人约 <b>${d.cost}</b> kr</span>`;
   }
 
   function dealLine(d, unit) {
@@ -1311,7 +1342,7 @@ footer a { color: inherit; }
   }
 
   function renderRecipe() {
-    const r = MENU.days[dayIdx];
+    const day = MENU.days[dayIdx], r = day.meals[mealIdx];
     const [big, small] = r.portions;
     const ing = r.ing.map((g) => {
       const buy = g.buy && g.deals.find((d) => d.sid === g.buy.sid && d.t === g.buy.t);
@@ -1323,10 +1354,10 @@ footer a { color: inherit; }
         ${others.length ? `<span class="ingalso">也在打折：${others.map((d) => `${esc(d.store)} ${tagText(d.pr)}${d.v ? `（${esc(d.v)}）` : ""}`).join("；")}</span>` : ""}
       </li>`;
     }).join("");
-    const time = r.time >= 60 ? `${+(r.time / 60).toFixed(1)} 小时` : `${r.time} 分钟`;
+    const kind = r.meal === "breakfast" ? "" : ` · ${esc(r.type_zh)}`;
     $("recipe").innerHTML = `
       <div class="rhead">
-        <div class="kicker">${r.wd} ${md(r.date)}${r.date === TODAY ? " · 今天" : ""} · ${esc(r.type_zh)} · 约 ${time}${r.on_sale ? ` · ${r.on_sale} 样食材在打折` : ""}</div>
+        <div class="kicker">${day.wd} ${md(day.date)}${day.date === TODAY ? " · 今天" : ""} · ${esc(r.meal_zh)}${kind} · 约 ${mins(r.time)}</div>
         <h2>${esc(r.zh)}</h2>
         <p class="why">${esc(r.why)}</p>
       </div>
@@ -1345,8 +1376,10 @@ footer a { color: inherit; }
     const src = d
       ? `<span class="minitag">${tagText(d.pr)}</span> ${d.member ? `<em class="mem-i">会员</em>` : ""}<b>${esc(d.t)}</b>${meta ? ` · ${esc(meta)}` : ""}${d.to ? ` · 特价到 ${endDate(d.to)}` : ""}`
       : `${esc(r.sv)} · 常规价约 ${krs(r.ref)} kr/${esc(r.ref_unit)}`;
+    const u = r.uses || [];
+    const when = u.length <= 4 ? `${u.join("、")}用` : `${u.slice(0, 3).join("、")}等 ${u.length} 顿用`;
     return `<div class="srow"><span class="what">${esc(r.zh)} <span class="q">${esc(r.disp)}</span></span><span class="cost">≈ ${r.cost} kr</span>
-      <span class="src">${src}</span><span class="when">${r.days.join("、")}用</span></div>`;
+      <span class="src">${src}</span><span class="when">${when}</span></div>`;
   }
 
   function renderShop(stale) {
@@ -1362,8 +1395,8 @@ footer a { color: inherit; }
     const pantry = s.pantry.length ? `<p class="pantry">家里常备（没有的话另买）：${s.pantry.map((r) => `${esc(r.zh)} ${esc(r.disp)}`).join("、")}，这周用量约 ${s.pantry_cost} kr。</p>` : "";
     $("shop").innerHTML = `<h2>本周买菜清单</h2>
       ${stale ? `<p class="note">这是上周的菜单，新一周的会在周一早上生成。</p>` : ""}
-      <p class="budget">7 顿晚餐、两人份，大约 <b>${s.total} kr</b>${s.total_ref > s.total ? `，全按常规价要 ${s.total_ref} kr，用上本周特价省 ${s.saving} kr` : ""}。平均每人每顿约 ${s.per_person_meal} kr。</p>
-      <p class="hint">在打折的食材按店分开列出。只省几块钱、还要多跑一段路的店就不去了，那些东西放进“其他食材”一起买。数量是一周的总用量。</p>
+      <p class="budget">一周 ${s.meals || 21} 顿（早中晚各 7 顿）、两人份，大约 <b>${s.total} kr</b>${s.total_ref > s.total ? `，全按常规价要 ${s.total_ref} kr，用上本周特价省 ${s.saving} kr` : ""}。平均每人每天约 ${s.per_person_day} kr。</p>
+      <p class="hint">在打折的食材按店分开列出，只省几块钱还要多跑一段路的店就不去了，那些东西放进“其他食材”一起买。数量是一周的总用量，后面写了哪几顿用；鱼虾和绿叶菜放不了一整周，可以周中再买一次。</p>
       ${groups}${regular}${pantry}`;
   }
 
@@ -1385,7 +1418,11 @@ footer a { color: inherit; }
   document.addEventListener("click", (e) => { const b = e.target.closest("[data-tab]"); if (b) setTab(b.dataset.tab, true); });
   $("days").addEventListener("click", (e) => {
     const b = e.target.closest("[data-day]"); if (!b || !MENU) return;
-    dayIdx = +b.dataset.day; renderDays(); renderRecipe();
+    dayIdx = +b.dataset.day; renderDays(); renderMeals(); renderRecipe();
+  });
+  $("meals").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-meal]"); if (!b || !MENU) return;
+    mealIdx = +b.dataset.meal; renderMeals(); renderRecipe();
   });
   setTab(location.hash === "#menu" ? "menu" : location.hash === "#deals" ? "deals" : ls.get("tab", "deals"));
 

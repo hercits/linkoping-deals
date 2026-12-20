@@ -1,98 +1,127 @@
 {
- "at": "2026-12-20T03:13+01:00",
+ "at": "2026-12-20T03:18+01:00",
  "source": "willys.se",
+ "method": "standard-option-v2",
  "items": {
   "lax": {
-   "kr_kg": 237.2,
-   "n": 5
+   "kr_kg": 230.0,
+   "n": 5,
+   "median": 237.2
   },
   "torsk": {
-   "kr_kg": 254.9,
-   "n": 2
+   "kr_kg": 237.2,
+   "n": 2,
+   "median": 254.9
   },
   "sej": {
-   "kr_kg": 177.2,
-   "n": 2
+   "kr_kg": 174.8,
+   "n": 2,
+   "median": 177.2
   },
   "rakor": {
-   "kr_kg": 249.7,
-   "n": 5
+   "kr_kg": 212.2,
+   "n": 5,
+   "median": 249.7
   },
   "kycklinglar": {
-   "kr_kg": 152.1,
-   "n": 4
+   "kr_kg": 149.8,
+   "n": 4,
+   "median": 152.1
   },
   "kycklingfars": {
-   "kr_kg": 93.8,
-   "n": 2
+   "kr_kg": 91.8,
+   "n": 2,
+   "median": 93.8
   },
   "flaskfile": {
-   "kr_kg": 169.0,
-   "n": 5
+   "kr_kg": 116.0,
+   "n": 5,
+   "median": 169.0
   },
   "notfars": {
-   "kr_kg": 152.7,
-   "n": 12
+   "kr_kg": 119.0,
+   "n": 12,
+   "median": 152.7
   },
   "lovbiff": {
-   "kr_kg": 269.0,
-   "n": 5
+   "kr_kg": 255.0,
+   "n": 5,
+   "median": 269.0
   },
   "feta": {
-   "kr_kg": 166.0,
-   "n": 8
+   "kr_kg": 152.7,
+   "n": 8,
+   "median": 166.0
   },
   "yoghurt": {
-   "kr_kg": 36.4,
-   "n": 10
+   "kr_kg": 29.9,
+   "n": 10,
+   "median": 36.4
   },
   "broccoli": {
-   "kr_kg": 31.1,
-   "n": 5
+   "kr_kg": 24.9,
+   "n": 5,
+   "median": 31.1
   },
   "morot": {
-   "kr_kg": 29.8,
-   "n": 11
+   "kr_kg": 13.9,
+   "n": 11,
+   "median": 29.8
   },
   "lok": {
-   "kr_kg": 10.9,
-   "n": 3
+   "kr_kg": 9.9,
+   "n": 3,
+   "median": 10.9
   },
   "potatis": {
-   "kr_kg": 16.4,
-   "n": 6
+   "kr_kg": 12.9,
+   "n": 6,
+   "median": 16.4
   },
   "sotpotatis": {
-   "kr_kg": 63.4,
-   "n": 3
+   "kr_kg": 24.9,
+   "n": 3,
+   "median": 63.4
   },
   "paprika": {
-   "kr_kg": 113.0,
-   "n": 2
+   "kr_kg": 59.9,
+   "n": 2,
+   "median": 113.0
   },
   "tomat": {
-   "kr_kg": 91.6,
-   "n": 5
+   "kr_kg": 79.6,
+   "n": 5,
+   "median": 91.6
+  },
+  "spenat": {
+   "kr_kg": 44.2,
+   "n": 7,
+   "median": 113.7
   },
   "vitkal": {
-   "kr_kg": 29.9,
-   "n": 3
+   "kr_kg": 14.9,
+   "n": 3,
+   "median": 29.9
   },
   "champinjoner": {
-   "kr_kg": 81.8,
-   "n": 9
+   "kr_kg": 58.2,
+   "n": 9,
+   "median": 81.8
   },
   "blomkal": {
-   "kr_kg": 37.8,
-   "n": 3
+   "kr_kg": 29.9,
+   "n": 3,
+   "median": 37.8
   },
   "ris": {
-   "kr_kg": 28.3,
-   "n": 3
+   "kr_kg": 27.4,
+   "n": 3,
+   "median": 28.3
   },
   "pasta": {
-   "kr_kg": 31.6,
-   "n": 6
+   "kr_kg": 28.6,
+   "n": 6,
+   "median": 31.6
   }
  }
 }

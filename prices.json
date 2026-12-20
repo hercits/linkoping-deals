@@ -1,7 +1,56 @@
 {
- "at": "2026-12-20T03:18+01:00",
+ "at": "2026-12-20T04:51+01:00",
  "source": "willys.se",
  "method": "standard-option-v2",
+ "tried": [
+  "aggnudlar",
+  "apple",
+  "banan",
+  "bar",
+  "blandfars",
+  "blomkal",
+  "broccoli",
+  "champinjoner",
+  "flaskfars",
+  "flaskfile",
+  "gradde",
+  "gronpaprika",
+  "havregryn",
+  "jasminris",
+  "korsbarstomat",
+  "kycklingbrost",
+  "kycklingklubba",
+  "kycklinglar",
+  "lammgryta",
+  "lammstek",
+  "lax",
+  "lingon",
+  "lok",
+  "lovbiff",
+  "mjolk",
+  "morot",
+  "notfars",
+  "notgryta",
+  "paprika",
+  "pasta",
+  "potatis",
+  "quinoa",
+  "rakor",
+  "ris",
+  "roktlax",
+  "ryggbiff",
+  "salladskal",
+  "sej",
+  "sotpotatis",
+  "spenat",
+  "tomat",
+  "torsk",
+  "valnotter",
+  "vetemjol",
+  "vitkal",
+  "yoghurt",
+  "zucchini"
+ ],
  "items": {
   "lax": {
    "kr_kg": 230.0,
@@ -28,11 +77,6 @@
    "n": 4,
    "median": 152.1
   },
-  "kycklingfars": {
-   "kr_kg": 91.8,
-   "n": 2,
-   "median": 93.8
-  },
   "flaskfile": {
    "kr_kg": 116.0,
    "n": 5,
@@ -47,11 +91,6 @@
    "kr_kg": 255.0,
    "n": 5,
    "median": 269.0
-  },
-  "feta": {
-   "kr_kg": 152.7,
-   "n": 8,
-   "median": 166.0
   },
   "yoghurt": {
    "kr_kg": 29.9,
@@ -122,6 +161,86 @@
    "kr_kg": 28.6,
    "n": 6,
    "median": 31.6
+  },
+  "blandfars": {
+   "kr_kg": 109.0,
+   "n": 6,
+   "median": 112.4
+  },
+  "flaskfars": {
+   "kr_kg": 65.9,
+   "n": 3,
+   "median": 74.9
+  },
+  "ryggbiff": {
+   "kr_kg": 355.0,
+   "n": 8,
+   "median": 432.0
+  },
+  "lammstek": {
+   "kr_kg": 165.0,
+   "n": 4,
+   "median": 197.0
+  },
+  "havregryn": {
+   "kr_kg": 18.5,
+   "n": 8,
+   "median": 18.8
+  },
+  "mjolk": {
+   "kr_kg": 11.9,
+   "n": 17,
+   "median": 13.3
+  },
+  "bar": {
+   "kr_kg": 95.6,
+   "n": 5,
+   "median": 99.8
+  },
+  "banan": {
+   "kr_kg": 21.9,
+   "n": 2,
+   "median": 22.9
+  },
+  "apple": {
+   "kr_kg": 23.9,
+   "n": 15,
+   "median": 29.9
+  },
+  "valnotter": {
+   "kr_kg": 144.8,
+   "n": 4,
+   "median": 181.9
+  },
+  "vetemjol": {
+   "kr_kg": 8.0,
+   "n": 7,
+   "median": 11.4
+  },
+  "aggnudlar": {
+   "kr_kg": 33.9,
+   "n": 2,
+   "median": 34.8
+  },
+  "jasminris": {
+   "kr_kg": 20.9,
+   "n": 9,
+   "median": 29.9
+  },
+  "roktlax": {
+   "kr_kg": 299.7,
+   "n": 5,
+   "median": 312.7
+  },
+  "lingon": {
+   "kr_kg": 53.1,
+   "n": 15,
+   "median": 70.6
+  },
+  "kycklingklubba": {
+   "kr_kg": 57.9,
+   "n": 2,
+   "median": 59.6
   }
  }
 }

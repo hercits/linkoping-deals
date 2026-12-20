@@ -800,12 +800,74 @@ button { cursor: pointer; }
 .item.open { background: var(--soft); }
 .empty { text-align: center; color: var(--muted); padding: 40px 12px; }
 
+/* tabs */
+.tabs { display: flex; gap: 4px; padding: 3px; background: var(--soft); border-radius: 11px; margin-bottom: 12px; }
+.tab { flex: 1; border: 0; background: none; border-radius: 8px; padding: 8px 10px; font-size: 15px; font-weight: 600; color: var(--muted); }
+.tab[aria-selected="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 2px rgb(0 0 0 / .1), inset 0 -2px 0 var(--accent); }
+.tonight { border: 0; background: none; padding: 0; color: var(--accent); font-size: 12.5px; font-weight: 600; text-align: left; }
+
+/* weekly menu */
+.days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 5px; }
+.day { border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 6px 2px 5px; display: grid; gap: 0; justify-items: center; min-width: 0; }
+.day b { font-size: 13.5px; }
+.day span { font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.day i { font-style: normal; font-size: 11px; color: var(--muted); }
+.day.today span { color: var(--accent); font-weight: 600; }
+.day[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.day[aria-pressed="true"] span, .day[aria-pressed="true"] i { color: var(--accent-ink); }
+.recipe { margin-top: 12px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.rhead { padding: 14px 14px 12px; display: grid; gap: 4px; }
+.kicker { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.rhead h2 { margin: 0; font-size: 21px; line-height: 1.3; text-wrap: balance; }
+.why { margin: 2px 0 0; font-size: 13.5px; color: var(--muted); max-width: 62ch; }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+.fact { padding: 10px 14px; display: grid; gap: 1px; border-left: 1px solid var(--line); min-width: 0; }
+.fact:first-child { border-left: 0; }
+.fact span, .fact small { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.fact b { font-family: var(--font-display); font-size: 22px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rsec { border-top: 1px solid var(--line); padding: 12px 14px 14px; }
+.rsec h3 { margin: 0 0 8px; font-size: 14px; font-weight: 600; }
+.ing { list-style: none; margin: 0; padding: 0; }
+.ingrow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1px 12px; padding: 8px 0; border-top: 1px dashed var(--line); }
+.ingrow:first-child { border-top: 0; padding-top: 0; }
+.ingname { font-weight: 600; overflow-wrap: anywhere; }
+.ingqty { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ingsv { font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
+.ingcost { font-size: 12.5px; color: var(--muted); text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ingdeal { grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 8px; align-items: start; margin-top: 4px; font-size: 13px; }
+.ingalso { grid-column: 1 / -1; font-size: 12px; color: var(--muted); margin-top: 2px; overflow-wrap: anywhere; }
+.minitag { display: inline-block; background: var(--tag); color: var(--tag-ink); border-radius: 5px; padding: 1px 6px; font-family: var(--font-display); font-weight: 700; font-size: 15px; line-height: 1.3; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.minitag small { font-size: 11px; }
+.dt { min-width: 0; overflow-wrap: anywhere; }
+.dt b { font-weight: 600; }
+.dw { display: flex; flex-wrap: wrap; align-items: center; gap: 0 6px; font-size: 12px; color: var(--muted); }
+.mem-i { font-style: normal; font-size: 11px; font-weight: 600; color: var(--warn); margin-right: 4px; }
+.steps { margin: 0; padding-left: 1.4em; display: grid; gap: 7px; font-size: 14.5px; max-width: 65ch; }
+.pantry { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+.shop { margin-top: 26px; }
+.shop > h2 { margin: 0 0 4px; font-size: 18px; }
+.budget { margin: 0; font-size: 14.5px; max-width: 65ch; }
+.budget b { font-family: var(--font-display); font-size: 20px; }
+.hint { margin: 4px 0 0; font-size: 13px; color: var(--muted); max-width: 65ch; }
+.sgroup { margin-top: 14px; }
+.sgroup .ghead h3 { margin: 0; font-size: 15.5px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.srow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 9px 12px; border-top: 1px solid var(--line); }
+.srow:first-child { border-top: 0; }
+.srow .what { font-weight: 600; overflow-wrap: anywhere; }
+.srow .q { font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+.srow .cost { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.srow .src { grid-column: 1 / -1; font-size: 13px; overflow-wrap: anywhere; }
+.srow .when { grid-column: 1 / -1; font-size: 12px; color: var(--muted); }
+
 footer { margin-top: 28px; font-size: 12.5px; color: var(--muted); display: grid; gap: 6px; }
 footer p { margin: 0; max-width: 65ch; }
 footer a { color: inherit; }
 
 @media (prefers-reduced-motion: no-preference) { .chip { transition: background-color .15s, color .15s; } }
 @media (max-width: 480px) {
+  .fact { padding: 9px 10px; }
+  .fact b { font-size: 19px; }
+  .day b { font-size: 12.5px; }
   .row { grid-template-columns: 48px minmax(0, 1fr) auto; gap: 10px; padding: 9px 10px; }
   .thumb { width: 48px; height: 48px; }
   .tag { min-width: 72px; }
@@ -820,6 +882,12 @@ footer a { color: inherit; }
 <div class="wrap">
   <div class="meta" id="meta"><b>第 – 周</b><span>正在读取…</span></div>
 
+  <div class="tabs" role="tablist" aria-label="页面">
+    <button type="button" class="tab" role="tab" id="tabDeals" data-tab="deals" aria-selected="true">本周特价</button>
+    <button type="button" class="tab" role="tab" id="tabMenu" data-tab="menu" aria-selected="false">每日菜谱</button>
+  </div>
+
+  <div id="dealsView">
   <section class="mapbox" id="mapbox" hidden>
     <div class="maphead"><span>点地图上的店，只看这家的优惠</span><button type="button" id="mapToggle">收起地图</button></div>
     <div id="map" role="region" aria-label="超市位置地图"></div>
@@ -846,11 +914,22 @@ footer a { color: inherit; }
   </div>
 
   <main id="list"><p class="empty">正在读取各家超市的优惠…</p></main>
+  </div>
+
+  <div id="menuView" hidden>
+    <div class="days" id="days" role="group" aria-label="选择哪一天"></div>
+    <div id="menuBody">
+      <article class="recipe" id="recipe"><p class="empty">正在读取本周菜单…</p></article>
+      <section class="shop" id="shop"></section>
+    </div>
+  </div>
 
   <footer>
-    <p>每条优惠第一行是品牌加中文名，第二行是和店里价签一致的瑞典语原名，第三行是品牌和规格。点开可以看大图和限购、有效期等信息。</p>
-    <p>优惠和商品图片来自 <a href="https://matpriskollen.se" target="_blank" rel="noopener">Matpriskollen</a>，每天早上自动更新。地图 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors。距离是到 Vallastaden 的直线距离。</p>
-    <p>Willys 和 Hemköp 的优惠会对照超市官网核实：标“✓ 真降价”表示特价低于这家店近 30 天的最低价（瑞典法律要求商家公布这个价格）；其他超市官网不提供原价，暂时无法核实。“比价”是 Matpriskollen 给出的每公斤、每升或每件价格，方便不同包装之间比较。标了“会员”的需要会员卡，限购和有效期点开就能看到，最终以店内价签为准。中文名是翻译的，新上架的商品可能暂时只有瑞典语。</p>
+    <p class="fmenu" hidden>每周一早上生成新一周的晚餐：七天不重样，也尽量不和上周重复。搭配参考瑞典食品局（Livsmedelsverket）的建议：每周两次鱼、两次素食、两次鸡肉，红肉只安排一次，主食用糙米、全麦意面、藜麦或土豆，每顿蔬菜占一半左右。会优先选主要食材这周在打折的菜。</p>
+    <p class="fmenu" hidden>热量和蛋白质按常见营养成分（生重）估算。大份和小份按两个人每天大约 2800 和 1800 kcal 的需要、晚餐占三分之一来分。价格：打折的食材按超市本周特价，其他按 Willys 官网当前的常规价（取不到时用估算价），按实际用量折算，整包买会有剩。最终以店里价签为准。</p>
+    <p class="fdeals">每条优惠第一行是品牌加中文名，第二行是和店里价签一致的瑞典语原名，第三行是品牌和规格。点开可以看大图和限购、有效期等信息。</p>
+    <p class="fdeals">优惠和商品图片来自 <a href="https://matpriskollen.se" target="_blank" rel="noopener">Matpriskollen</a>，每天早上自动更新。地图 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors。距离是到 Vallastaden 的直线距离。</p>
+    <p class="fdeals">Willys 和 Hemköp 的优惠会对照超市官网核实：标“✓ 真降价”表示特价低于这家店近 30 天的最低价（瑞典法律要求商家公布这个价格）；其他超市官网不提供原价，暂时无法核实。“比价”是 Matpriskollen 给出的每公斤、每升或每件价格，方便不同包装之间比较。标了“会员”的需要会员卡，限购和有效期点开就能看到，最终以店内价签为准。中文名是翻译的，新上架的商品可能暂时只有瑞典语。</p>
   </footer>
 </div>
 
@@ -1118,7 +1197,7 @@ footer a { color: inherit; }
   }
 
   // map
-  let map = null;
+  let map = null, mapBounds = null, mapFitted = false;
   function initMap() {
     if (!GEO || !window.L || map) return;
     const pts = STORES.filter((s) => s.lat != null);
@@ -1138,7 +1217,8 @@ footer a { color: inherit; }
         .bindTooltip(`${s.name} · ${kr(s.km, 1)} km`, { direction: "top", offset: [0, -8] })
         .bindPopup(`<b>${esc(s.name)}</b><br>${kr(s.km, 1)} km · ${n} 条优惠<br><button type="button" data-only="${esc(s.id)}">只看这家</button>`);
     }
-    map.fitBounds(L.latLngBounds([home, ...pts.map((s) => [s.lat, s.lon])]), { padding: [24, 24] });
+    mapBounds = L.latLngBounds([home, ...pts.map((s) => [s.lat, s.lon])]);
+    map.fitBounds(mapBounds, { padding: [24, 24] });
     if (collapsed) setMap(false);
   }
   function setMap(open) {
@@ -1198,9 +1278,120 @@ footer a { color: inherit; }
     else if (more) more.hidden = !open;
   });
 
+  // ---------------------------------------------------------------- weekly menu
+  let MENU = null, dayIdx = 0;
+  const TODAY = (() => { try { return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Stockholm" }).format(new Date()); } catch (e) { return new Date().toISOString().slice(0, 10); } })();
+  const md = (iso) => { const [, m, d] = iso.split("-").map(Number); return `${m}月${d}日`; };
+  const shortDate = (iso) => { const [, m, d] = iso.split("-").map(Number); return `${m}/${d}`; };
+  const storeKm = (sid, k) => (BYID[sid] && BYID[sid].km != null ? BYID[sid].km : k);
+  const endDate = (ts) => { if (!ts) return ""; const d = new Date(ts * 1000); return `${d.getMonth() + 1}月${d.getDate()}日`; };
+  const krs = (v) => kr(v, v < 20 ? 2 : 0);
+
+  function initMenu(menu) {
+    MENU = menu && Array.isArray(menu.days) && menu.days.length === 7 ? menu : null;
+    if (!MENU) {
+      $("menuBody").innerHTML = `<p class="empty">本周菜单还没生成，明天早上自动更新后就会出现。</p>`;
+      return;
+    }
+    const i = MENU.days.findIndex((d) => d.date === TODAY);
+    dayIdx = i >= 0 ? i : (new Date().getDay() + 6) % 7;
+    renderDays(); renderRecipe(); renderShop(TODAY > MENU.days[6].date);
+    const t = MENU.days[dayIdx];
+    $("meta").insertAdjacentHTML("beforeend", `<button type="button" class="tonight" data-tab="menu">${i >= 0 ? "今晚吃" : t.wd}：${esc(t.zh)} →</button>`);
+  }
+
+  function renderDays() {
+    $("days").innerHTML = MENU.days.map((d, i) => `<button type="button" class="day${d.date === TODAY ? " today" : ""}" data-day="${i}" aria-pressed="${i === dayIdx}" title="${esc(d.zh)}"><b>${d.wd}</b><span>${d.date === TODAY ? "今天" : shortDate(d.date)}</span><i>${esc(d.type_zh)}</i></button>`).join("");
+  }
+
+  function dealLine(d, unit) {
+    const k = storeKm(d.sid, d.km);
+    const meta = [d.br, d.v].filter(Boolean).join(", ");
+    return `<span class="minitag">${tagText(d.pr)}</span><span class="dt">${d.member ? `<em class="mem-i">会员</em>` : ""}<b>${esc(d.t)}</b>${meta ? ` · ${esc(meta)}` : ""}<span class="dw">${dot(d.chain)}${esc(d.store)}${k != null ? ` · ${kr(k, 1)} km` : ""}${d.up ? ` · 约 ${krs(d.up)} kr/${esc(unit)}` : ""}${d.to ? ` · 到 ${endDate(d.to)}` : ""}</span></span>`;
+  }
+
+  function renderRecipe() {
+    const r = MENU.days[dayIdx];
+    const [big, small] = r.portions;
+    const ing = r.ing.map((g) => {
+      const buy = g.buy && g.deals.find((d) => d.sid === g.buy.sid && d.t === g.buy.t);
+      const others = g.deals.filter((d) => d !== buy && d.up && d.up < g.ref * 0.98).slice(0, 2);
+      return `<li class="ingrow">
+        <span class="ingname">${esc(g.zh)}</span><span class="ingqty">${esc(g.disp)}</span>
+        <span class="ingsv">${g.pantry ? "家里常备 · " : "店里找："}${esc(g.sv)}</span><span class="ingcost">≈ ${kr(g.cost, 0)} kr</span>
+        ${buy ? `<span class="ingdeal">${dealLine(buy, g.ref_unit)}</span>` : ""}
+        ${others.length ? `<span class="ingalso">也在打折：${others.map((d) => `${esc(d.store)} ${tagText(d.pr)}${d.v ? `（${esc(d.v)}）` : ""}`).join("；")}</span>` : ""}
+      </li>`;
+    }).join("");
+    const time = r.time >= 60 ? `${+(r.time / 60).toFixed(1)} 小时` : `${r.time} 分钟`;
+    $("recipe").innerHTML = `
+      <div class="rhead">
+        <div class="kicker">${r.wd} ${md(r.date)}${r.date === TODAY ? " · 今天" : ""} · ${esc(r.type_zh)} · 约 ${time}${r.on_sale ? ` · ${r.on_sale} 样食材在打折` : ""}</div>
+        <h2>${esc(r.zh)}</h2>
+        <p class="why">${esc(r.why)}</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><span>${esc(big.label)}</span><b>${big.kcal} kcal</b><small>蛋白质 ${big.protein} g</small></div>
+        <div class="fact"><span>${esc(small.label)}</span><b>${small.kcal} kcal</b><small>蛋白质 ${small.protein} g</small></div>
+        <div class="fact"><span>两人估价</span><b>${r.cost} kr</b><small>${r.cost_ref > r.cost ? `常规价约 ${r.cost_ref} kr` : "按常规价"}</small></div>
+      </div>
+      <div class="rsec"><h3>食材（两人份）</h3><ul class="ing">${ing}</ul>
+        ${r.pantry && r.pantry.length ? `<p class="pantry">另备：${r.pantry.map(esc).join("、")}</p>` : ""}</div>
+      <div class="rsec"><h3>做法</h3><ol class="steps">${r.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol></div>`;
+  }
+
+  function shopRow(r, d) {
+    const meta = d ? [d.br, d.v].filter(Boolean).join(", ") : "";
+    const src = d
+      ? `<span class="minitag">${tagText(d.pr)}</span> ${d.member ? `<em class="mem-i">会员</em>` : ""}<b>${esc(d.t)}</b>${meta ? ` · ${esc(meta)}` : ""}${d.to ? ` · 特价到 ${endDate(d.to)}` : ""}`
+      : `${esc(r.sv)} · 常规价约 ${krs(r.ref)} kr/${esc(r.ref_unit)}`;
+    return `<div class="srow"><span class="what">${esc(r.zh)} <span class="q">${esc(r.disp)}</span></span><span class="cost">≈ ${r.cost} kr</span>
+      <span class="src">${src}</span><span class="when">${r.days.join("、")}用</span></div>`;
+  }
+
+  function renderShop(stale) {
+    const s = MENU.shopping, rs = s.regular_store || {};
+    const groups = s.stores.map((g) => {
+      const k = storeKm(g.sid, g.km);
+      return `<div class="sgroup"><div class="ghead"><h3>${dot(g.chain)}${esc(g.name)}</h3><span class="gmeta">${k != null ? kr(k, 1) + " km · " : ""}约 ${g.cost} kr · 省 ${g.saving} kr</span></div>
+        <div class="items">${g.items.map((r) => shopRow(r, r.deal)).join("")}</div></div>`;
+    }).join("");
+    const regCost = s.regular.reduce((a, r) => a + r.cost, 0);
+    const regular = s.regular.length ? `<div class="sgroup"><div class="ghead"><h3>其他食材</h3><span class="gmeta">这周没在打折，在 ${esc(rs.name || "最近的超市")} 一起买 · 约 ${regCost} kr</span></div>
+        <div class="items">${s.regular.map((r) => shopRow(r, null)).join("")}</div></div>` : "";
+    const pantry = s.pantry.length ? `<p class="pantry">家里常备（没有的话另买）：${s.pantry.map((r) => `${esc(r.zh)} ${esc(r.disp)}`).join("、")}，这周用量约 ${s.pantry_cost} kr。</p>` : "";
+    $("shop").innerHTML = `<h2>本周买菜清单</h2>
+      ${stale ? `<p class="note">这是上周的菜单，新一周的会在周一早上生成。</p>` : ""}
+      <p class="budget">7 顿晚餐、两人份，大约 <b>${s.total} kr</b>${s.total_ref > s.total ? `，全按常规价要 ${s.total_ref} kr，用上本周特价省 ${s.saving} kr` : ""}。平均每人每顿约 ${s.per_person_meal} kr。</p>
+      <p class="hint">在打折的食材按店分开列出。只省几块钱、还要多跑一段路的店就不去了，那些东西放进“其他食材”一起买。数量是一周的总用量。</p>
+      ${groups}${regular}${pantry}`;
+  }
+
+  function setTab(t, user) {
+    const menu = t === "menu";
+    $("dealsView").hidden = menu;
+    $("menuView").hidden = !menu;
+    $("tabDeals").setAttribute("aria-selected", String(!menu));
+    $("tabMenu").setAttribute("aria-selected", String(menu));
+    document.querySelectorAll(".fdeals").forEach((p) => (p.hidden = menu));
+    document.querySelectorAll(".fmenu").forEach((p) => (p.hidden = !menu));
+    ls.set("tab", t);
+    if (user) {
+      try { history.replaceState(null, "", menu ? "#menu" : location.pathname + location.search); } catch (e) {}
+      window.scrollTo(0, 0);
+    }
+    if (!menu && map) setTimeout(() => { map.invalidateSize(); if (!mapFitted && mapBounds) { map.fitBounds(mapBounds, { padding: [24, 24] }); mapFitted = true; } }, 0);
+  }
+  document.addEventListener("click", (e) => { const b = e.target.closest("[data-tab]"); if (b) setTab(b.dataset.tab, true); });
+  $("days").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-day]"); if (!b || !MENU) return;
+    dayIdx = +b.dataset.day; renderDays(); renderRecipe();
+  });
+  setTab(location.hash === "#menu" ? "menu" : location.hash === "#deals" ? "deals" : ls.get("tab", "deals"));
+
   const getJSON = (u) => fetch(u, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
-  Promise.all([getJSON("data.json"), getJSON("geo.json").catch(() => null)])
-    .then(([data, geo]) => init(data, geo))
+  Promise.all([getJSON("data.json"), getJSON("geo.json").catch(() => null), getJSON("menu.json").catch(() => null)])
+    .then(([data, geo, menu]) => { init(data, geo); initMenu(menu); if (!$("dealsView").hidden && map && mapBounds) setTimeout(() => { map.invalidateSize(); map.fitBounds(mapBounds, { padding: [24, 24] }); mapFitted = true; }, 0); })
     .catch(() => { $("list").innerHTML = `<p class="empty">优惠数据没有加载出来，刷新一下页面试试。</p>`; $("meta").innerHTML = `<b>第 – 周</b>`; });
 })();
 </script>

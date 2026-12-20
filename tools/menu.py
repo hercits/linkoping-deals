@@ -129,11 +129,14 @@ def willys_kr_kg(p):
     return pv / kg if kg else None
 
 
+METHOD = "standard-option-v2"  # bump to force a refresh when the price rule changes
+
+
 def refresh_refs(ingredients, path="prices.json", max_age_days=6):
     cache = load(path, {})
     try:
         age = now_se() - datetime.fromisoformat(cache.get("at"))
-        if age < timedelta(days=max_age_days) and cache.get("items"):
+        if age < timedelta(days=max_age_days) and cache.get("items") and cache.get("method") == METHOD:
             return cache
     except Exception:
         pass
@@ -162,15 +165,17 @@ def refresh_refs(ingredients, path="prices.json", max_age_days=6):
             if v:
                 vals.append(v)
         if len(vals) >= 2:
-            med = statistics.median(vals[:12])
-            if 0.4 * ing["ref"] <= med <= 2.5 * ing["ref"]:
-                items[iid] = {"kr_kg": round(med, 1), "n": len(vals)}
+            # the standard option people usually buy, not organic or premium: the lower quartile
+            vals.sort()
+            pick = vals[0] if len(vals) < 4 else vals[len(vals) // 4]
+            if 0.5 * ing["ref"] <= pick <= 2 * ing["ref"]:
+                items[iid] = {"kr_kg": round(pick, 1), "n": len(vals), "median": round(statistics.median(vals), 1)}
             else:
-                log(f"  {iid}: Willys median {med:.0f} kr/kg looks off next to {ing['ref']}; using the estimate")
+                log(f"  {iid}: Willys price {pick:.0f} kr/kg looks off next to {ing['ref']}; using the estimate")
         time.sleep(0.7)
     if not items:
         return cache if cache.get("items") else {"at": None, "items": {}}
-    out = {"at": now_se().isoformat(timespec="minutes"), "source": "willys.se", "items": items}
+    out = {"at": now_se().isoformat(timespec="minutes"), "source": "willys.se", "method": METHOD, "items": items}
     with open(path, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     log(f"  regular prices from Willys for {len(items)} ingredients")

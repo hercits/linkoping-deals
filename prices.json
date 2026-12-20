@@ -1,0 +1,98 @@
+{
+ "at": "2026-12-20T03:13+01:00",
+ "source": "willys.se",
+ "items": {
+  "lax": {
+   "kr_kg": 237.2,
+   "n": 5
+  },
+  "torsk": {
+   "kr_kg": 254.9,
+   "n": 2
+  },
+  "sej": {
+   "kr_kg": 177.2,
+   "n": 2
+  },
+  "rakor": {
+   "kr_kg": 249.7,
+   "n": 5
+  },
+  "kycklinglar": {
+   "kr_kg": 152.1,
+   "n": 4
+  },
+  "kycklingfars": {
+   "kr_kg": 93.8,
+   "n": 2
+  },
+  "flaskfile": {
+   "kr_kg": 169.0,
+   "n": 5
+  },
+  "notfars": {
+   "kr_kg": 152.7,
+   "n": 12
+  },
+  "lovbiff": {
+   "kr_kg": 269.0,
+   "n": 5
+  },
+  "feta": {
+   "kr_kg": 166.0,
+   "n": 8
+  },
+  "yoghurt": {
+   "kr_kg": 36.4,
+   "n": 10
+  },
+  "broccoli": {
+   "kr_kg": 31.1,
+   "n": 5
+  },
+  "morot": {
+   "kr_kg": 29.8,
+   "n": 11
+  },
+  "lok": {
+   "kr_kg": 10.9,
+   "n": 3
+  },
+  "potatis": {
+   "kr_kg": 16.4,
+   "n": 6
+  },
+  "sotpotatis": {
+   "kr_kg": 63.4,
+   "n": 3
+  },
+  "paprika": {
+   "kr_kg": 113.0,
+   "n": 2
+  },
+  "tomat": {
+   "kr_kg": 91.6,
+   "n": 5
+  },
+  "vitkal": {
+   "kr_kg": 29.9,
+   "n": 3
+  },
+  "champinjoner": {
+   "kr_kg": 81.8,
+   "n": 9
+  },
+  "blomkal": {
+   "kr_kg": 37.8,
+   "n": 3
+  },
+  "ris": {
+   "kr_kg": 28.3,
+   "n": 3
+  },
+  "pasta": {
+   "kr_kg": 31.6,
+   "n": 6
+  }
+ }
+}

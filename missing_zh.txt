@@ -153,6 +153,8 @@ Havregryn/Havregryn Fiber-
 Havrekuddar/Havreringar
 Helgskinka av kalkon
 Himalayasalt
+Hundgodis
+Hundmat, paté, 12-p
 Hundmat, torrfoder
 Hårfärg Casting/Excellence/Magic Retouch/Preference
 Hårfärg Nutrisse
@@ -169,6 +171,7 @@ Julbukett
 Juledamerost
 Julefröjd m. russin, skivat
 Julefröjd/Kavring/Vörtbröd, skivat
+Julefröjd/Vörtbröd, skivat
 Julgrupp Julefrid
 Julknäcke
 Julkorv, kokt
@@ -247,6 +250,7 @@ Lammfiol m. ben, rökt
 Lammgrytbitar
 Lammhultssylta m. kalvkött
 Lax, gravad/kallrökt/najad, skivad
+Laxfilé, dubbel, varmrökt
 Laxsida, rökt
 Lemonad
 Levain
@@ -275,7 +279,6 @@ Marschall, stor
 Marshmallows, mini
 Matfolie/Ugns- & Grillfolie
 Matjessill, konserv
-Matkex, smaksatta
 Matlåda m. lock, glas
 Matlåda, glas m. lock
 Medwurst Cognacs-
@@ -370,6 +373,7 @@ Sill i glas
 Sill i småglas
 Sill i storglas
 Sill, inlagd
+Sillinläggning
 Sjömansbiff av nöt
 Skagenröra, vegansk
 Skogaholmslimpa/Varsågod, skivad
@@ -377,6 +381,7 @@ Skorpa
 Skärbräda
 Skärbräda Rund, akacia
 Småcitrus i nät
+Smör, normalsaltat
 Smörgåsgrill
 Smörgåsgurka, skivad, inlagd
 Snabbkaffe, original
@@ -392,10 +397,10 @@ Sushiredskap
 Sylta
 Sås
 Sås Hovmästar-
+Sås Rom-, laktosfri
 Tacosås
 Tandborsthuvud iO, refill
 Tandborsthuvud, refill
-Tepåse
 Tepåse, eko
 Termoskanna
 Termosmugg, rostfritt stål
@@ -410,6 +415,7 @@ Tonic Water
 Tortilla Majs-
 Tortilla Soft-, fullkorn, 8-p
 Tuggben
+Tuggpinne
 Tulpaner, 12-p
 Tunnbröd Abisko/Sarek, mjölkfri
 Ugnsform, nonstick

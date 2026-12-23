@@ -1,11 +1,13 @@
 Aluminiumfolie
 Amaryllis, snittblomma
+Amaryllisbukett
 Ankbröstfilé
 Ansjovisfilé, original
 Apelsin
 Apelsin i nät
 Apelsin i nät, eko
 Asiatisk krydda
+Avokado, mogen
 Bacon, skivat, 3-p
 Bakelse Profiteroles-, fylld
 Bakplåtspapper
@@ -22,6 +24,7 @@ Blandfärs 50/50
 Blandfärs, eko
 Blockchoklad
 Blodapelsin i nät
+Blåbär i ask
 Blåbär, frysta
 Blåbär, stora i ask
 Brieost
@@ -38,6 +41,7 @@ Cambozolaost
 Cantuccini, hasselnötter/pistagenötter
 Carlssons Fyrkant/Originalrost, skivad
 Carpaccio m. Parmigiano Reggiano, skivad
+Cashewnötter, naturella
 Caviar Tång-, röd/svart
 Caviar Tång-, vegetarisk
 Caviar, röd/svart, finkornig
@@ -69,8 +73,10 @@ Chokladpåse
 Chokladpåse Lindor
 Ciabatta, butiksbakad
 Cider, alkoholfri
+Cider, alkoholfri, flaska
 Clementin
 Clementin i korg
+Crackers Mix
 Dadlar Mazafati
 Dadlar i ask, färska
 Dadlar, färska
@@ -93,6 +99,7 @@ Doftljus/Doftpinne
 Dressing/Sås
 Dryck med ciderkaraktär
 Eltandborste
+Entrecôte av angus Rib eye
 Fikon
 Fish & Crisp
 Flergångsglas, plast
@@ -153,6 +160,7 @@ Havregryn/Havregryn Fiber-
 Havrekuddar/Havreringar
 Helgskinka av kalkon
 Himalayasalt
+Hummer, kokt
 Hundgodis
 Hundmat, paté, 12-p
 Hundmat, torrfoder
@@ -160,6 +168,7 @@ Hårfärg Casting/Excellence/Magic Retouch/Preference
 Hårfärg Nutrisse
 Hårinpackning Elvital
 Hårstylingprodukter Got2b
+Ismaskin
 Janssons Frestelse, Mannerström
 Jordnötssmör, eko
 Jordnötter
@@ -229,6 +238,7 @@ Knut Saffrans-
 Knäckebröd Fäbod-, frön & havssalt
 Knäckebröd Fäbod-, original/surdeg
 Korvbröd Durum-, stora, 8-p
+Krustad
 Krustad Smördegs-, mini
 Krydda i småglas
 Krysantemum Flower Rockets
@@ -256,12 +266,14 @@ Lemonad
 Levain
 Leverpastej, bredbar/skivbar i ask
 Leverpastej, ugnsbakad
+Litchi
 Lussekatt
 Läsk/Vatten/Öl 2,1%, 20-p
 Löjrom Amerikansk-, premium
 Lök, gul i nät/Morot i påse
 Lök, gul/röd i nät
 Lök, röd i nät
+Lösviktsgodis
 Lövbiff av fransyska
 Majonnäs
 Majonnäs i glas
@@ -317,6 +329,7 @@ Pesto
 Pizza, 2-p
 Pizzaugn
 Plastfolie/Ugns- & Grillfolie
+Pomelo Honungs-
 Pommes
 Potatis
 Potatis Duchesse-
@@ -362,6 +375,7 @@ Rödkål/Vitkål
 Röra/Sallad
 Salami Magnifico-, skivad
 Salamisnacks
+Sallad Gentile-
 Sallad i påse, eko
 Senap Dijon-
 Senap i tub
@@ -386,11 +400,14 @@ Smörgåsgrill
 Smörgåsgurka, skivad, inlagd
 Snabbkaffe, original
 Snacks
+Snacks Rye
 Spareribs av fläskkött, grillade
 Specialbestick, rostfritt stål
+Spetskål
 St Paulia i kruka
 Stavmixer
 Stekpanna, keramisk
+Striploin av angus
 Ströbröd
 Ströbröd, eko
 Sushiredskap
@@ -429,6 +446,7 @@ Vesterhavsost, eko
 Vetemjöl, eko
 Vildsvinsfärs
 Vin, mousserande, alkoholfritt
+Vindruvor, gröna
 Västerbottensost, lagrad
 Växt, grön i kruka
 Våffelmix Kejsar-
@@ -449,3 +467,4 @@ iKaffe, mjölkfri
 Öl 3,5%, burk, 6-p
 Öl, alkoholfri, burk, eko, 6-p
 Ölkorv
+Ölkorv, cabanossi/hot amigo

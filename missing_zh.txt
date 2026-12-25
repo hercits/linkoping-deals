@@ -9,6 +9,7 @@ Apelsin i nät, eko
 Asiatisk krydda
 Avokado, mogen
 Bacon, skivat, 3-p
+Baguette Hel-
 Bakelse Profiteroles-, fylld
 Bakplåtspapper
 Bakpulver, original/eko
@@ -93,7 +94,6 @@ Digestivekex, original
 Digestivekex, original/mindre socker
 Dill i flowpack
 Dill i knippe
-Dill/Gräslök i påse
 Dip Cheddar-
 Doftljus/Doftpinne
 Dressing/Sås
@@ -160,6 +160,7 @@ Havregryn/Havregryn Fiber-
 Havrekuddar/Havreringar
 Helgskinka av kalkon
 Himalayasalt
+Hummer
 Hummer, kokt
 Hundgodis
 Hundmat, paté, 12-p
@@ -237,6 +238,7 @@ Kladdkaka, mjölkfri
 Knut Saffrans-
 Knäckebröd Fäbod-, frön & havssalt
 Knäckebröd Fäbod-, original/surdeg
+Korv Fuet
 Korvbröd Durum-, stora, 8-p
 Krustad
 Krustad Smördegs-, mini
@@ -269,6 +271,7 @@ Leverpastej, ugnsbakad
 Litchi
 Lussekatt
 Läsk/Vatten/Öl 2,1%, 20-p
+Löjrom
 Löjrom Amerikansk-, premium
 Lök, gul i nät/Morot i påse
 Lök, gul/röd i nät
@@ -308,6 +311,7 @@ Nötfärs
 Nötfärs, eko
 Nötrulle
 Nötstek av fransyska, nätad
+Olivolja Classico Extra Virgin
 Olivolja, smaksatt
 Onsalakorv
 Orkidé Brud- i keramikkruka
@@ -315,6 +319,7 @@ Orkidé Brud- i kruka
 Ost Familjefavoriter
 Ost, lagrad
 Ostbricka
+Oxfilé
 Pajdeg/Smördeg
 Papper Hushålls-
 Papper Toalett-

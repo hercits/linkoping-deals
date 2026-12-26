@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T04:51+01:00",
+ "at": "2026-12-26T12:02+01:00",
  "source": "willys.se",
  "method": "standard-option-v2",
  "tried": [
@@ -53,9 +53,9 @@
  ],
  "items": {
   "lax": {
-   "kr_kg": 230.0,
-   "n": 5,
-   "median": 237.2
+   "kr_kg": 237.2,
+   "n": 4,
+   "median": 258.4
   },
   "torsk": {
    "kr_kg": 237.2,
@@ -68,9 +68,9 @@
    "median": 177.2
   },
   "rakor": {
-   "kr_kg": 212.2,
-   "n": 5,
-   "median": 249.7
+   "kr_kg": 199.3,
+   "n": 6,
+   "median": 231.0
   },
   "kycklinglar": {
    "kr_kg": 149.8,
@@ -123,9 +123,9 @@
    "median": 63.4
   },
   "paprika": {
-   "kr_kg": 59.9,
+   "kr_kg": 69.9,
    "n": 2,
-   "median": 113.0
+   "median": 118.0
   },
   "tomat": {
    "kr_kg": 79.6,
@@ -179,8 +179,8 @@
   },
   "lammstek": {
    "kr_kg": 165.0,
-   "n": 4,
-   "median": 197.0
+   "n": 5,
+   "median": 209.0
   },
   "havregryn": {
    "kr_kg": 18.5,
@@ -203,14 +203,14 @@
    "median": 22.9
   },
   "apple": {
-   "kr_kg": 23.9,
-   "n": 15,
+   "kr_kg": 24.9,
+   "n": 16,
    "median": 29.9
   },
   "valnotter": {
    "kr_kg": 144.8,
-   "n": 4,
-   "median": 181.9
+   "n": 3,
+   "median": 219.0
   },
   "vetemjol": {
    "kr_kg": 8.0,

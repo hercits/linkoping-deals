@@ -1,4 +1,5 @@
 Ananas
+Ananas utan krona
 Avfallspåse m. dragsko
 Avokado
 Avokado, 3-p
@@ -31,6 +32,8 @@ Brieost Kolibrie
 Brieost de Meaux
 Brieost/Getost
 Brytbönor
+Bukett Gott Nytt År-
+Bukett Nyårsdröm
 Bulle Kanel-
 Bär, frysta, eko
 Bär/Frukt, fryst
@@ -47,6 +50,8 @@ Cheez/Chips
 Chiafrön, eko
 Chips Lant-
 Chips Tortilla-
+Chips Tortilla- Giant
+Chips Tortilla-, ost/salta
 Chips/Ostbågar/Ringar
 Chips/Snacks
 Chips/Tacosås/Tortilla Soft-
@@ -90,6 +95,7 @@ Folie
 Fond
 Frukt, konserv
 Fruktcocktail/Persikohalvor/Päronhalvor, konserv
+Färdigrätt Sallad
 Färskost
 Färskost, gräslök, laktosfri
 Färskost, laktosfri
@@ -157,11 +163,13 @@ Krukväxt, blommande
 Krustad
 Kräftor Lyx-/Räkor Lyx- i lake, handskalade
 Kräftstjärtar i lake
+Kvarg Protein
 Kycklingbröstfilé/Kycklinglårfilé
 Kycklingdelar, friterade/grillade/kryddade
 Kycklingsnacks
 Köttfärs Nöt & Grönt
 Lammrostbiff
+Lammstek
 Lammytterfilé
 Lantbröd Havssalt, skivat
 Lasagne Karins Familje-
@@ -171,6 +179,7 @@ Levain Rustique
 Levainbröd
 Leverpastej, bredbar i ask
 Lime
+Litchi
 Läsk Zero, 24-p
 Läsk, burk, 4-p
 Läsk, original/zero, burk, 6-p
@@ -206,6 +215,7 @@ Mugg m. fat
 Multihackare
 Mynta i flowpack
 Nyårsbukett
+Nötfärs
 Nötkräm Pistage-
 Oliver
 Oliver Gordal m. kärnor
@@ -242,6 +252,8 @@ Pinsa
 Pinsa, 2-p
 Pinsasås/Pizzasås
 Pitabröd
+Pizza Margherita- XXL, 4-p
+Pizza Salami- XXL, 4-p
 Pizza, mini, 24-p
 Pizza, stenugnsbakad
 Pizzabotten m. tomatsås, 2-p
@@ -249,6 +261,7 @@ Pizzadeg, surdeg
 Pizzadeg/Pizzakit
 Pizzasås
 Plankstekbräda
+Pomelo Honungs-
 Pommes
 Pommes Fries Super Crunch
 Pommes Frites
@@ -295,6 +308,7 @@ Salami Tryffel-, skivad
 Salami, rökt
 Salamichips/-snacks/-sticks
 Salamisnacks
+Sallad Snack-, protein
 Sallad i påse, eko
 Sallad, finbladig i påse
 Salladslök i knippe
@@ -335,6 +349,7 @@ Sås, värmbar
 T-bone Steak av nöt
 Tacofärs
 Tacokrydda
+Tacokrydda, 3-p
 Tacokryddmix
 Tacosås
 Tacotubs/Tortilla
@@ -350,11 +365,13 @@ Tonic Water, eko
 Torskfilé Fin, 3-p
 Torskryggfilé
 Torskryggfilé, 3-p
+Tortilla Soft-, 10-p
 Tulpaner i kruka
 Tunnkrisp
 Tvättmedel/Sköljmedel, flytande/pulver
 Tårta
 Tårta Mousse-
+Valnötter Grenoble m. skal
 Varmkorv, laktosfri
 Vatten, kolsyrat
 Vatten, kolsyrat, flaska

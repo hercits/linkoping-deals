@@ -8,7 +8,6 @@ Avokado, tärnad
 Babyspenat/Ruccola/Småbladsmix i påse, eko
 Babyspenat/Salladsmix i påse, eko
 Baguette
-Baguette Hel-
 Baguette Levain
 Baguette Vitlöks-
 Baguette Vitlöks-, 2-p
@@ -213,6 +212,7 @@ Mozzarellaost
 Mozzarellaost, riven
 Mugg m. fat
 Multihackare
+Munk
 Mynta i flowpack
 Nyårsbukett
 Nötfärs
@@ -224,7 +224,6 @@ Oliver, eko
 Oliver, gröna
 Oliver, gröna, marinerade
 Olivolja Classico
-Olivolja Classico Extra Virgin
 Olivolja Extra Virgin i sprayflaska
 Olivolja, eko
 Originalrost, skivad
@@ -245,7 +244,6 @@ Pan Pizza, 9-p
 Pannkakor Mums-
 Papper Toalett- Classic
 Paprika Spets-, röd i påse
-Parmesanost Parmigiano Reggiano, lagrad
 Pasta
 Pepparbiff/Vitlöksbiff av nötinnanlår
 Pinsa
@@ -303,7 +301,6 @@ Räksallad/Skagenröra
 Räktorped, friterad
 Rödräkor, skalade, frysta
 Salami
-Salami Fuet-, lufttorkad
 Salami Tryffel-, skivad
 Salami, rökt
 Salamichips/-snacks/-sticks

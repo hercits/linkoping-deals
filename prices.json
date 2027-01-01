@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T12:02+01:00",
+ "at": "2027-01-01T13:53+01:00",
  "source": "willys.se",
  "method": "standard-option-v2",
  "tried": [
@@ -59,8 +59,8 @@
   },
   "torsk": {
    "kr_kg": 237.2,
-   "n": 2,
-   "median": 254.9
+   "n": 3,
+   "median": 239.7
   },
   "sej": {
    "kr_kg": 174.8,
@@ -82,11 +82,6 @@
    "n": 5,
    "median": 169.0
   },
-  "notfars": {
-   "kr_kg": 119.0,
-   "n": 12,
-   "median": 152.7
-  },
   "lovbiff": {
    "kr_kg": 255.0,
    "n": 5,
@@ -99,8 +94,8 @@
   },
   "broccoli": {
    "kr_kg": 24.9,
-   "n": 5,
-   "median": 31.1
+   "n": 6,
+   "median": 32.1
   },
   "morot": {
    "kr_kg": 13.9,
@@ -130,7 +125,7 @@
   "tomat": {
    "kr_kg": 79.6,
    "n": 5,
-   "median": 91.6
+   "median": 99.6
   },
   "spenat": {
    "kr_kg": 44.2,
@@ -159,8 +154,8 @@
   },
   "pasta": {
    "kr_kg": 28.6,
-   "n": 6,
-   "median": 31.6
+   "n": 5,
+   "median": 31.2
   },
   "blandfars": {
    "kr_kg": 109.0,
@@ -174,13 +169,13 @@
   },
   "ryggbiff": {
    "kr_kg": 355.0,
-   "n": 8,
+   "n": 6,
    "median": 432.0
   },
   "lammstek": {
    "kr_kg": 165.0,
-   "n": 5,
-   "median": 209.0
+   "n": 4,
+   "median": 197.0
   },
   "havregryn": {
    "kr_kg": 18.5,
@@ -214,8 +209,8 @@
   },
   "vetemjol": {
    "kr_kg": 8.0,
-   "n": 7,
-   "median": 11.4
+   "n": 6,
+   "median": 10.1
   },
   "aggnudlar": {
    "kr_kg": 33.9,
@@ -229,7 +224,7 @@
   },
   "roktlax": {
    "kr_kg": 299.7,
-   "n": 5,
+   "n": 3,
    "median": 312.7
   },
   "lingon": {
